@@ -2,8 +2,8 @@ const projectsList = [
   {
     title: "Portfolio Website",
     description:
-      "A personal portfolio website created to showcase my skills, projects, and contact details using HTML and CSS.",
-    link: "/images/Profile.jpeg"
+      "A personal portfolio website created to showcase my skills, projects, and contact details.",
+    link: "https://priyankas26-ps.github.io/PORTFOLIO_PRIYANKA/"
   },
   {
     title: "Labourlink",
@@ -22,7 +22,7 @@ export default function Projects() {
           <div className="project-card" key={project.title}>
             <h3>{project.title}</h3>
             <p>{project.description}</p>
-            <a href={project.link} target="_blank" rel="noreferrer">
+            <a className="project-link" href={project.link} target="_blank" rel="noreferrer">
               View Project
             </a>
           </div>

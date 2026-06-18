@@ -52,8 +52,47 @@ nav ul li a:hover { color: white; font-weight: bold; }
 
 .skills li { padding: 8px; font-size: 25px; }
 
-.projects { display: flex; gap: 20px; flex-wrap: wrap; }
-.project-card { background: white; padding: 20px; width: 250px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 760px;
+}
+
+.project-card {
+  background: white;
+  padding: 22px;
+  min-height: 220px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-card h3 {
+  font-size: 24px;
+}
+
+.project-card p {
+  font-size: 17px;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.project-link {
+  align-self: flex-start;
+  background: black;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.project-link:hover {
+  background: #d63384;
+}
 
 .contact p { margin: 10px 0; font-size: 30px; }
 
